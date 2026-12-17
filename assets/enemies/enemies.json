@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "size": [
+    256,
+    256
+  ],
+  "anchor": [
+    128,
+    128
+  ],
+  "source": "generated atlas, identities from approved enemies.jpg",
+  "sprites": {
+    "drifter": {
+      "index": 0,
+      "file": "drifter.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        25,
+        24,
+        231,
+        231
+      ],
+      "bodyBounds": [
+        25,
+        24,
+        231,
+        231
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 31941,
+      "translucentPixels": 2233,
+      "sizeBytes": 27284,
+      "sha256": "78aa22732221099dc1ffc44a99ea369d430593035c84445969477508240b5ba5"
+    },
+    "darter": {
+      "index": 1,
+      "file": "darter.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        17,
+        45,
+        239,
+        210
+      ],
+      "bodyBounds": [
+        17,
+        45,
+        239,
+        210
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 41476,
+      "translucentPixels": 1713,
+      "sizeBytes": 18352,
+      "sha256": "30ff9ddeef9cd0ccd2821539ff7d466e9d51f53e00bd5e6bb76da59d52e6673d"
+    },
+    "splitter": {
+      "index": 2,
+      "file": "splitter.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        16,
+        51,
+        240,
+        204
+      ],
+      "bodyBounds": [
+        16,
+        51,
+        240,
+        204
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 37727,
+      "translucentPixels": 1883,
+      "sizeBytes": 23992,
+      "sha256": "822bd9a2c37ea672669f998420dc60f80f8cdc04f3f1e6f26009ebf5b2e6b770"
+    },
+    "shield": {
+      "index": 3,
+      "file": "shield.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        19,
+        23,
+        237,
+        232
+      ],
+      "bodyBounds": [
+        19,
+        23,
+        237,
+        232
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 27379,
+      "translucentPixels": 4412,
+      "sizeBytes": 29718,
+      "sha256": "2ae963e050d272b89038a4e5d60dc246537f59756968d8cdbeac333f3efbb011"
+    },
+    "spitter": {
+      "index": 4,
+      "file": "spitter.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        24,
+        38,
+        232,
+        217
+      ],
+      "bodyBounds": [
+        24,
+        38,
+        232,
+        217
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 39886,
+      "translucentPixels": 1731,
+      "sizeBytes": 20492,
+      "sha256": "efe071af00db856fe45c370131d7cdbb96d6d555eb6a1bbfbf3da0024ff51274"
+    },
+    "swarm": {
+      "index": 5,
+      "file": "swarm.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        16,
+        35,
+        239,
+        221
+      ],
+      "bodyBounds": [
+        16,
+        35,
+        239,
+        221
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 35999,
+      "translucentPixels": 3310,
+      "sizeBytes": 29828,
+      "sha256": "68155d52f3cba06ff98b31422134ac97224414f540af3ed40371959ac42c95f8"
+    },
+    "leech": {
+      "index": 6,
+      "file": "leech.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        20,
+        29,
+        236,
+        227
+      ],
+      "bodyBounds": [
+        20,
+        29,
+        236,
+        227
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 36575,
+      "translucentPixels": 2586,
+      "sizeBytes": 24738,
+      "sha256": "9e8eedefaa0692630091383efda6bb1104c33b875577573b5aa6a1beec128c7f"
+    },
+    "frost": {
+      "index": 7,
+      "file": "frost.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        28,
+        29,
+        227,
+        227
+      ],
+      "bodyBounds": [
+        28,
+        29,
+        227,
+        227
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 34358,
+      "translucentPixels": 2685,
+      "sizeBytes": 27088,
+      "sha256": "402aa952f66f879927874b10a88db4353085d9aed3ffa63ad3945e79dbb1b683"
+    },
+    "cloaker": {
+      "index": 8,
+      "file": "cloaker.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        16,
+        27,
+        240,
+        228
+      ],
+      "bodyBounds": [
+        16,
+        27,
+        240,
+        228
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 29543,
+      "translucentPixels": 15855,
+      "sizeBytes": 32170,
+      "sha256": "b9e515cce0f3911df65f7ceacb0d66520b2c4446f66cffac3200de27711a20c1",
+      "note": "Targeted material pass: genuine semitransparent cap/frills, mostly opaque facialcore."
+    },
+    "bomber": {
+      "index": 9,
+      "file": "bomber.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        37,
+        23,
+        218,
+        232
+      ],
+      "bodyBounds": [
+        37,
+        23,
+        218,
+        232
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 35163,
+      "translucentPixels": 1900,
+      "sizeBytes": 23878,
+      "sha256": "dc38634e6cc616ba8e6aa24bebfdec9902b856f10aa90ec97d68b8fbdd01eea5"
+    },
+    "anchor": {
+      "index": 10,
+      "file": "anchor.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        21,
+        22,
+        235,
+        233
+      ],
+      "bodyBounds": [
+        21,
+        22,
+        235,
+        233
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 37214,
+      "translucentPixels": 1908,
+      "sizeBytes": 23170,
+      "sha256": "4a571e9ef88dab19a174c6e89b57f4982b782ba3a9ec89c22c1a83bf173353db"
+    },
+    "mimic": {
+      "index": 11,
+      "file": "mimic.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        25,
+        25,
+        231,
+        230
+      ],
+      "bodyBounds": [
+        25,
+        25,
+        231,
+        230
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 30304,
+      "translucentPixels": 1396,
+      "sizeBytes": 22498,
+      "sha256": "14293add28cdfdb40d4e4abf8abfe6cd394abbd3f49a91d5e00abb12e4243faa"
+    },
+    "child": {
+      "index": 12,
+      "file": "child.webp",
+      "width": 256,
+      "height": 256,
+      "anchor": [
+        128,
+        128
+      ],
+      "visualBounds": [
+        17,
+        16,
+        238,
+        240
+      ],
+      "bodyBounds": [
+        17,
+        16,
+        238,
+        240
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "sizeBytes": 23670,
+      "sha256": "e80ffe83222bba1f094cb1f3e28227a9ee604ef0fb64b9ee197de9b7166bd1cd",
+      "note": "Optional individual splitter child; child.png alternate also included."
+    }
+  },
+  "selectedSpriteBytes": 326878
+}
