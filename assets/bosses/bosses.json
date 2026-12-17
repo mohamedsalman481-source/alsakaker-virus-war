@@ -1,0 +1,541 @@
+{
+  "version": 1,
+  "coordinateSystem": "Normalized [0..1] coordinates relative to the complete final image, including transparent padding. Bounding boxes use pixels x,y,width,height. Weak points are suggested art anchors, not collision code.",
+  "sprites": [
+    {
+      "id": "kraken",
+      "file": "kraken.webp",
+      "width": 640,
+      "height": 640,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bbox": [
+        29,
+        79,
+        582,
+        482
+      ],
+      "normalizedBounds": [
+        0.04531,
+        0.12344,
+        0.90938,
+        0.75313
+      ],
+      "bytes": 91892,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "weakpoints": [
+        {
+          "id": "heart",
+          "center": [
+            0.52393,
+            0.56807
+          ],
+          "radius": [
+            0.07407,
+            0.07407
+          ]
+        }
+      ],
+      "source": "/workspace/scratch/0452703c14e0/virus-boss-assets/sources/kraken.png",
+      "sha256": "fe855191c8cf2c8cba6553ecf7f54e7f131e2816930d3b3151837d8489b8fc33"
+    },
+    {
+      "id": "zeppelin",
+      "file": "zeppelin.webp",
+      "width": 640,
+      "height": 640,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bbox": [
+        29,
+        169,
+        582,
+        302
+      ],
+      "normalizedBounds": [
+        0.04531,
+        0.26406,
+        0.90938,
+        0.47187
+      ],
+      "bytes": 57664,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "weakpoints": [
+        {
+          "id": "turbine-left",
+          "center": [
+            0.4427,
+            0.60448
+          ],
+          "radius": [
+            0.07616,
+            0.0952
+          ]
+        },
+        {
+          "id": "turbine-right",
+          "center": [
+            0.72734,
+            0.60448
+          ],
+          "radius": [
+            0.07616,
+            0.0952
+          ]
+        }
+      ],
+      "source": "/workspace/scratch/0452703c14e0/generated_images/exec-8d11e026-9e0d-450e-950c-907d22e3b6d8.png",
+      "sha256": "b15de734c3f10f6bbd5aa6f2bb4be6273b49b75cd88a02d8ebccbd126b64aec9"
+    },
+    {
+      "id": "hydra",
+      "file": "hydra.webp",
+      "width": 640,
+      "height": 640,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bbox": [
+        29,
+        29,
+        582,
+        581
+      ],
+      "normalizedBounds": [
+        0.04531,
+        0.04531,
+        0.90938,
+        0.90781
+      ],
+      "bytes": 128512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "weakpoints": [
+        {
+          "id": "head-left",
+          "center": [
+            0.2177,
+            0.42281
+          ],
+          "radius": [
+            0.07058,
+            0.07058
+          ]
+        },
+        {
+          "id": "head-center",
+          "center": [
+            0.50941,
+            0.27696
+          ],
+          "radius": [
+            0.0781,
+            0.07528
+          ]
+        },
+        {
+          "id": "head-right",
+          "center": [
+            0.79171,
+            0.43599
+          ],
+          "radius": [
+            0.07058,
+            0.07058
+          ]
+        },
+        {
+          "id": "bud-left",
+          "center": [
+            0.32215,
+            0.75311
+          ],
+          "radius": [
+            0.04705,
+            0.04705
+          ]
+        },
+        {
+          "id": "bud-center",
+          "center": [
+            0.516,
+            0.64772
+          ],
+          "radius": [
+            0.04705,
+            0.04705
+          ]
+        },
+        {
+          "id": "bud-right",
+          "center": [
+            0.70891,
+            0.76158
+          ],
+          "radius": [
+            0.04705,
+            0.04705
+          ]
+        }
+      ],
+      "source": "/workspace/scratch/0452703c14e0/generated_images/exec-8f38d7ca-7f3e-4101-9318-8d993f10acd3.png",
+      "sha256": "3b0339ce8c984542f217d15409ebd2fb84f0cce32d192a4171aac231d0e43a16"
+    },
+    {
+      "id": "reactor",
+      "file": "reactor.webp",
+      "width": 640,
+      "height": 640,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bbox": [
+        30,
+        50,
+        581,
+        538
+      ],
+      "normalizedBounds": [
+        0.04688,
+        0.07812,
+        0.90781,
+        0.84062
+      ],
+      "bytes": 125772,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "weakpoints": [
+        {
+          "id": "reactor-core",
+          "center": [
+            0.55824,
+            0.54668
+          ],
+          "radius": [
+            0.08363,
+            0.10036
+          ]
+        },
+        {
+          "id": "blade-hub-ul",
+          "center": [
+            0.22569,
+            0.26725
+          ],
+          "radius": [
+            0.03936,
+            0.03936
+          ]
+        },
+        {
+          "id": "blade-hub-ur",
+          "center": [
+            0.77667,
+            0.26725
+          ],
+          "radius": [
+            0.03936,
+            0.03936
+          ]
+        },
+        {
+          "id": "blade-hub-ll",
+          "center": [
+            0.22569,
+            0.74936
+          ],
+          "radius": [
+            0.03936,
+            0.03936
+          ]
+        },
+        {
+          "id": "blade-hub-lr",
+          "center": [
+            0.77667,
+            0.74936
+          ],
+          "radius": [
+            0.03936,
+            0.03936
+          ]
+        }
+      ],
+      "source": "/workspace/scratch/0452703c14e0/generated_images/exec-7f448d3a-20ea-4adb-8ae3-f583895be885.png",
+      "sha256": "5a2f0e5e10e7eb8599789ff8142205db15ed061be72939183edae1c0d801815f"
+    },
+    {
+      "id": "queen",
+      "file": "queen.webp",
+      "width": 640,
+      "height": 640,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bbox": [
+        29,
+        63,
+        582,
+        513
+      ],
+      "normalizedBounds": [
+        0.04531,
+        0.09844,
+        0.90938,
+        0.80156
+      ],
+      "bytes": 114064,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "weakpoints": [
+        {
+          "id": "node-left",
+          "center": [
+            0.33662,
+            0.51583
+          ],
+          "radius": [
+            0.06108,
+            0.06108
+          ]
+        },
+        {
+          "id": "node-right",
+          "center": [
+            0.73458,
+            0.52442
+          ],
+          "radius": [
+            0.06108,
+            0.06108
+          ]
+        },
+        {
+          "id": "node-lower",
+          "center": [
+            0.52653,
+            0.65135
+          ],
+          "radius": [
+            0.07635,
+            0.07635
+          ]
+        }
+      ],
+      "source": "/workspace/scratch/0452703c14e0/generated_images/exec-2b0ee887-3b5c-4b22-a5c5-15d36cbf753c.png",
+      "sha256": "1a91984c6bdee60762767c16cef0ca44738813a78ab0aa85a6cd1037718243d6"
+    }
+  ],
+  "parts": {
+    "file": "boss-parts.webp",
+    "width": 2048,
+    "height": 1024,
+    "columns": 4,
+    "rows": 2,
+    "cell": 512,
+    "bytes": 441284,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "source": "/workspace/scratch/0452703c14e0/generated_images/exec-65817bf5-d7b5-43c3-92d7-3764c59e8fbe.png",
+    "frames": [
+      {
+        "i": 0,
+        "id": "kraken-body",
+        "sourceRect": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "contentRect": [
+          37,
+          24,
+          438,
+          464
+        ],
+        "centerAnchor": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "i": 1,
+        "id": "kraken-arm",
+        "sourceRect": [
+          512,
+          0,
+          512,
+          512
+        ],
+        "contentRect": [
+          24,
+          85,
+          464,
+          342
+        ],
+        "centerAnchor": [
+          0.5,
+          0.5
+        ],
+        "suggestedAttachment": [
+          0.08186,
+          0.71412
+        ]
+      },
+      {
+        "i": 2,
+        "id": "hydra-trunk",
+        "sourceRect": [
+          1024,
+          0,
+          512,
+          512
+        ],
+        "contentRect": [
+          24,
+          26,
+          464,
+          459
+        ],
+        "centerAnchor": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "i": 3,
+        "id": "hydra-head",
+        "sourceRect": [
+          1536,
+          0,
+          512,
+          512
+        ],
+        "contentRect": [
+          28,
+          24,
+          455,
+          464
+        ],
+        "centerAnchor": [
+          0.5,
+          0.5
+        ],
+        "suggestedAttachment": [
+          0.37385,
+          0.87256
+        ]
+      },
+      {
+        "i": 4,
+        "id": "reactor-core",
+        "sourceRect": [
+          0,
+          512,
+          512,
+          512
+        ],
+        "contentRect": [
+          31,
+          24,
+          450,
+          464
+        ],
+        "centerAnchor": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "i": 5,
+        "id": "reactor-blade",
+        "sourceRect": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "contentRect": [
+          24,
+          44,
+          464,
+          423
+        ],
+        "centerAnchor": [
+          0.5,
+          0.5
+        ],
+        "suggestedAttachment": [
+          0.46621,
+          0.59703
+        ]
+      },
+      {
+        "i": 6,
+        "id": "queen-body",
+        "sourceRect": [
+          1024,
+          512,
+          512,
+          512
+        ],
+        "contentRect": [
+          31,
+          24,
+          450,
+          464
+        ],
+        "centerAnchor": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "i": 7,
+        "id": "queen-ring",
+        "sourceRect": [
+          1536,
+          512,
+          512,
+          512
+        ],
+        "contentRect": [
+          24,
+          94,
+          464,
+          324
+        ],
+        "centerAnchor": [
+          0.5,
+          0.5
+        ],
+        "suggestedAttachment": [
+          0.49022,
+          0.51502
+        ]
+      }
+    ]
+  },
+  "totalRuntimeBytes": 959188
+}
