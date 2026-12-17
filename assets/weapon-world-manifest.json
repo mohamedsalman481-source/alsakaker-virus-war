@@ -1,0 +1,310 @@
+{
+  "backgrounds": {
+    "bay": {
+      "file": "background-bay.webp",
+      "width": 1672,
+      "height": 941,
+      "floorY": 0.839,
+      "fasciaY": 0.884,
+      "quietField": [
+        0.16,
+        0.02,
+        0.84,
+        0.64
+      ],
+      "quality": 88,
+      "bytes": 228258
+    },
+    "helwan": {
+      "file": "background-helwan.webp",
+      "width": 1672,
+      "height": 941,
+      "floorY": 0.848,
+      "fasciaY": 0.888,
+      "quietField": [
+        0.16,
+        0.02,
+        0.84,
+        0.64
+      ],
+      "quality": 88,
+      "bytes": 201616
+    },
+    "mayo": {
+      "file": "background-mayo.webp",
+      "width": 1672,
+      "height": 941,
+      "floorY": 0.839,
+      "fasciaY": 0.884,
+      "quietField": [
+        0.16,
+        0.02,
+        0.84,
+        0.64
+      ],
+      "quality": 88,
+      "bytes": 254850
+    },
+    "lab": {
+      "file": "background-lab.webp",
+      "width": 1672,
+      "height": 941,
+      "floorY": 0.839,
+      "fasciaY": 0.889,
+      "quietField": [
+        0.16,
+        0.02,
+        0.84,
+        0.64
+      ],
+      "quality": 88,
+      "bytes": 136844
+    },
+    "core": {
+      "file": "background-core.webp",
+      "width": 1672,
+      "height": 941,
+      "floorY": 0.834,
+      "fasciaY": 0.884,
+      "quietField": [
+        0.16,
+        0.02,
+        0.84,
+        0.64
+      ],
+      "quality": 88,
+      "bytes": 93362
+    }
+  },
+  "weapons": {
+    "bubble": {
+      "file": "gun-bubble.webp",
+      "width": 320,
+      "height": 256,
+      "facing": -1,
+      "forward": [
+        -1,
+        0
+      ],
+      "grip": [
+        0.6822,
+        0.76211
+      ],
+      "muzzle": [
+        0.24245,
+        0.46074
+      ],
+      "muzzles": [
+        [
+          0.24245,
+          0.46074
+        ]
+      ],
+      "primaryMuzzle": 0,
+      "contentRect": [
+        64,
+        12,
+        191,
+        232
+      ],
+      "bytes": 21474
+    },
+    "triple": {
+      "file": "gun-triple.webp",
+      "width": 320,
+      "height": 256,
+      "facing": -1,
+      "forward": [
+        -1,
+        0
+      ],
+      "grip": [
+        0.6913,
+        0.76751
+      ],
+      "muzzle": [
+        0.17244,
+        0.45087
+      ],
+      "muzzles": [
+        [
+          0.17419,
+          0.32858
+        ],
+        [
+          0.17244,
+          0.45087
+        ],
+        [
+          0.17244,
+          0.57316
+        ]
+      ],
+      "primaryMuzzle": 1,
+      "contentRect": [
+        44,
+        12,
+        231,
+        232
+      ],
+      "bytes": 23812
+    },
+    "beam": {
+      "file": "gun-beam.webp",
+      "width": 320,
+      "height": 256,
+      "facing": -1,
+      "forward": [
+        -1,
+        0
+      ],
+      "grip": [
+        0.76539,
+        0.74151
+      ],
+      "muzzle": [
+        0.13607,
+        0.4149
+      ],
+      "muzzles": [
+        [
+          0.13607,
+          0.4149
+        ]
+      ],
+      "primaryMuzzle": 0,
+      "contentRect": [
+        30,
+        12,
+        260,
+        232
+      ],
+      "bytes": 25288
+    },
+    "arc": {
+      "file": "gun-arc.webp",
+      "width": 320,
+      "height": 256,
+      "facing": -1,
+      "forward": [
+        -1,
+        0
+      ],
+      "grip": [
+        0.75969,
+        0.77732
+      ],
+      "muzzle": [
+        0.18204,
+        0.28547
+      ],
+      "muzzles": [
+        [
+          0.18204,
+          0.28547
+        ],
+        [
+          0.18204,
+          0.6622
+        ]
+      ],
+      "primaryMuzzle": 0,
+      "contentRect": [
+        47,
+        12,
+        226,
+        232
+      ],
+      "bytes": 26532
+    },
+    "frost": {
+      "file": "gun-frost.webp",
+      "width": 320,
+      "height": 256,
+      "facing": -1,
+      "forward": [
+        -1,
+        0
+      ],
+      "grip": [
+        0.7049,
+        0.78178
+      ],
+      "muzzle": [
+        0.16486,
+        0.50723
+      ],
+      "muzzles": [
+        [
+          0.16486,
+          0.50723
+        ]
+      ],
+      "primaryMuzzle": 0,
+      "contentRect": [
+        48,
+        12,
+        223,
+        232
+      ],
+      "bytes": 24564
+    },
+    "seeker": {
+      "file": "gun-seeker.webp",
+      "width": 320,
+      "height": 256,
+      "facing": -1,
+      "forward": [
+        -1,
+        0
+      ],
+      "grip": [
+        0.70333,
+        0.77645
+      ],
+      "muzzle": [
+        0.19782,
+        0.45843
+      ],
+      "muzzles": [
+        [
+          0.19948,
+          0.30669
+        ],
+        [
+          0.19782,
+          0.45843
+        ],
+        [
+          0.19782,
+          0.60601
+        ]
+      ],
+      "primaryMuzzle": 1,
+      "contentRect": [
+        50,
+        12,
+        220,
+        232
+      ],
+      "bytes": 23686
+    }
+  },
+  "rendererNotes": {
+    "weaponFacing": -1,
+    "forwardAngleRadians": 3.141592653589793,
+    "weaponCanvas": [
+      320,
+      256
+    ],
+    "attach": "position grip at hand, rotate image by aimAngle - PI, then transform muzzle with the same matrix.",
+    "backgroundFloor": "floorY is normalized image Y for the back edge of the flat walking deck; align it to gameplay floor. fasciaY marks its front lip."
+  },
+  "weaponAtlas": {
+    "file": "guns-atlas.webp",
+    "cols": 3,
+    "rows": 2,
+    "cellWidth": 320,
+    "cellHeight": 256
+  }
+}
