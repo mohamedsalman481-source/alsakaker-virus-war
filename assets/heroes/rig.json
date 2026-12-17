@@ -1,0 +1,1106 @@
+{
+  "version": 1,
+  "coordinateSystem": {
+    "x": "right",
+    "y": "down",
+    "groundY": 0,
+    "angles": "radians; canvas clockwise-positive",
+    "units": "authored image pixels; scale whole rig uniformly"
+  },
+  "heroes": {
+    "layla": {
+      "sourceAtlas": {
+        "filename": "exec-9ad42dc2-98e0-4cc5-b182-36294692a9ec.png",
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "cols": 3,
+        "rows": 2,
+        "cell": [
+          512,
+          512
+        ]
+      },
+      "parts": {
+        "head": {
+          "src": "layla/head.webp",
+          "width": 247,
+          "height": 248,
+          "sourceCell": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            33,
+            14,
+            490,
+            473
+          ],
+          "scale": 0.5228758169934641,
+          "padding": 4,
+          "joints": {
+            "neck": [
+              155,
+              238
+            ]
+          },
+          "anchorName": "neck",
+          "anchor": [
+            155,
+            238
+          ],
+          "opaqueBounds": [
+            6,
+            6,
+            241,
+            242
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        "torso": {
+          "src": "layla/torso.webp",
+          "width": 175,
+          "height": 208,
+          "sourceCell": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            77,
+            36,
+            444,
+            475
+          ],
+          "scale": 0.45558086560364464,
+          "padding": 4,
+          "joints": {
+            "neck": [
+              90,
+              18
+            ],
+            "shoulderLeft": [
+              26,
+              62
+            ],
+            "shoulderRight": [
+              148,
+              45
+            ],
+            "hipLeft": [
+              51,
+              164
+            ],
+            "hipRight": [
+              125,
+              164
+            ]
+          },
+          "anchorName": "neck",
+          "anchor": [
+            90,
+            18
+          ],
+          "opaqueBounds": [
+            6,
+            6,
+            169,
+            202
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        "armLeft": {
+          "src": "layla/armLeft.webp",
+          "width": 195,
+          "height": 154,
+          "sourceCell": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            63,
+            85,
+            471,
+            405
+          ],
+          "scale": 0.4573170731707317,
+          "padding": 4,
+          "joints": {
+            "shoulder": [
+              22,
+              117
+            ],
+            "elbow": [
+              86,
+              122
+            ],
+            "wrist": [
+              153,
+              58
+            ],
+            "hand": [
+              166,
+              34
+            ]
+          },
+          "anchorName": "shoulder",
+          "anchor": [
+            22,
+            117
+          ],
+          "opaqueBounds": [
+            6,
+            6,
+            189,
+            148
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        "armRight": {
+          "src": "layla/armRight.webp",
+          "width": 176,
+          "height": 158,
+          "sourceCell": [
+            0,
+            512,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            82,
+            74,
+            450,
+            402
+          ],
+          "scale": 0.4573170731707317,
+          "padding": 4,
+          "joints": {
+            "shoulder": [
+              22,
+              121
+            ],
+            "elbow": [
+              65,
+              125
+            ],
+            "wrist": [
+              125,
+              62
+            ],
+            "hand": [
+              144,
+              31
+            ]
+          },
+          "anchorName": "shoulder",
+          "anchor": [
+            22,
+            121
+          ],
+          "opaqueBounds": [
+            6,
+            6,
+            170,
+            152
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        "legLeft": {
+          "src": "layla/legLeft.webp",
+          "width": 109,
+          "height": 188,
+          "sourceCell": [
+            512,
+            512,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            114,
+            17,
+            384,
+            497
+          ],
+          "scale": 0.375,
+          "padding": 4,
+          "joints": {
+            "hip": [
+              32,
+              14
+            ],
+            "knee": [
+              54,
+              79
+            ],
+            "ankle": [
+              45,
+              133
+            ],
+            "foot": [
+              64,
+              184
+            ]
+          },
+          "anchorName": "hip",
+          "anchor": [
+            32,
+            14
+          ],
+          "opaqueBounds": [
+            6,
+            6,
+            103,
+            183
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        "legRight": {
+          "src": "layla/legRight.webp",
+          "width": 115,
+          "height": 187,
+          "sourceCell": [
+            1024,
+            512,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            109,
+            17,
+            395,
+            494
+          ],
+          "scale": 0.375,
+          "padding": 4,
+          "joints": {
+            "hip": [
+              32,
+              14
+            ],
+            "knee": [
+              59,
+              78
+            ],
+            "ankle": [
+              52,
+              135
+            ],
+            "foot": [
+              69,
+              183
+            ]
+          },
+          "anchorName": "hip",
+          "anchor": [
+            32,
+            14
+          ],
+          "opaqueBounds": [
+            6,
+            5,
+            110,
+            181
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      },
+      "drawOrder": [
+        "legLeft",
+        "legRight",
+        "torso",
+        "armLeft",
+        "head",
+        "armRight"
+      ],
+      "bindPose": {
+        "head": {
+          "joint": [
+            -32.5,
+            -316.0
+          ],
+          "rotation": 0,
+          "scale": 1
+        },
+        "torso": {
+          "joint": [
+            -32.5,
+            -316.0
+          ],
+          "rotation": 0,
+          "scale": 1
+        },
+        "armLeft": {
+          "joint": [
+            -96.5,
+            -272.0
+          ],
+          "rotation": 0,
+          "scale": 1.25
+        },
+        "armRight": {
+          "joint": [
+            25.5,
+            -289.0
+          ],
+          "rotation": -0.13962634015954636,
+          "scale": 0.9
+        },
+        "legLeft": {
+          "joint": [
+            -71.5,
+            -170.0
+          ],
+          "rotation": 0,
+          "scale": 1
+        },
+        "legRight": {
+          "joint": [
+            2.5,
+            -170.0
+          ],
+          "rotation": 0,
+          "scale": 1
+        }
+      },
+      "bindWorldJoints": {
+        "head": {
+          "neck": [
+            -32.5,
+            -316.0
+          ]
+        },
+        "torso": {
+          "neck": [
+            -32.5,
+            -316.0
+          ],
+          "shoulderLeft": [
+            -96.5,
+            -272.0
+          ],
+          "shoulderRight": [
+            25.5,
+            -289.0
+          ],
+          "hipLeft": [
+            -71.5,
+            -170.0
+          ],
+          "hipRight": [
+            2.5,
+            -170.0
+          ]
+        },
+        "armLeft": {
+          "shoulder": [
+            -96.5,
+            -272.0
+          ],
+          "elbow": [
+            -16.5,
+            -265.75
+          ],
+          "wrist": [
+            67.25,
+            -345.75
+          ],
+          "hand": [
+            83.5,
+            -375.75
+          ]
+        },
+        "armRight": {
+          "shoulder": [
+            25.5,
+            -289.0
+          ],
+          "elbow": [
+            64.324,
+            -290.821
+          ],
+          "wrist": [
+            109.908,
+            -354.485
+          ],
+          "hand": [
+            122.958,
+            -384.493
+          ]
+        },
+        "legLeft": {
+          "hip": [
+            -71.5,
+            -170.0
+          ],
+          "knee": [
+            -49.5,
+            -105.0
+          ],
+          "ankle": [
+            -58.5,
+            -51.0
+          ],
+          "foot": [
+            -39.5,
+            0.0
+          ]
+        },
+        "legRight": {
+          "hip": [
+            2.5,
+            -170.0
+          ],
+          "knee": [
+            29.5,
+            -106.0
+          ],
+          "ankle": [
+            22.5,
+            -49.0
+          ],
+          "foot": [
+            39.5,
+            -1.0
+          ]
+        }
+      },
+      "groundAnchor": [
+        0,
+        0
+      ],
+      "bounds": {
+        "left": -181.5,
+        "top": -548.0,
+        "right": 161.287,
+        "bottom": -1.0,
+        "width": 342.787,
+        "height": 547.0
+      },
+      "weaponGuide": {
+        "anchor": [
+          103.229,
+          -380.121
+        ],
+        "gripLeft": [
+          83.5,
+          -375.75
+        ],
+        "gripRight": [
+          122.958,
+          -384.493
+        ],
+        "direction": [
+          0,
+          -1
+        ],
+        "suggestedMuzzle": [
+          103.229,
+          -572.0
+        ],
+        "note": "No gun is included. Draw separate gun and drive its recoil/projectile origin from an owner-authored muzzle socket."
+      },
+      "skeleton": {
+        "torso": {
+          "parent": "root",
+          "pivot": "neck"
+        },
+        "head": {
+          "parent": "torso",
+          "parentJoint": "neck",
+          "pivot": "neck"
+        },
+        "armLeft": {
+          "parent": "torso",
+          "parentJoint": "shoulderLeft",
+          "pivot": "shoulder"
+        },
+        "armRight": {
+          "parent": "torso",
+          "parentJoint": "shoulderRight",
+          "pivot": "shoulder"
+        },
+        "legLeft": {
+          "parent": "torso",
+          "parentJoint": "hipLeft",
+          "pivot": "hip"
+        },
+        "legRight": {
+          "parent": "torso",
+          "parentJoint": "hipRight",
+          "pivot": "hip"
+        }
+      }
+    },
+    "layali": {
+      "sourceAtlas": {
+        "filename": "exec-d46f197f-40ae-47e0-8937-cbf92099a946.png",
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "cols": 3,
+        "rows": 2,
+        "cell": [
+          512,
+          512
+        ]
+      },
+      "parts": {
+        "head": {
+          "src": "layali/head.webp",
+          "width": 239,
+          "height": 248,
+          "sourceCell": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            32,
+            9,
+            486,
+            481
+          ],
+          "scale": 0.5084745762711864,
+          "padding": 4,
+          "joints": {
+            "neck": [
+              150,
+              238
+            ]
+          },
+          "anchorName": "neck",
+          "anchor": [
+            150,
+            238
+          ],
+          "opaqueBounds": [
+            6,
+            6,
+            233,
+            242
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        "torso": {
+          "src": "layali/torso.webp",
+          "width": 182,
+          "height": 208,
+          "sourceCell": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            60,
+            44,
+            451,
+            493
+          ],
+          "scale": 0.44543429844098,
+          "padding": 4,
+          "joints": {
+            "neck": [
+              94,
+              18
+            ],
+            "shoulderLeft": [
+              27,
+              60
+            ],
+            "shoulderRight": [
+              155,
+              43
+            ],
+            "hipLeft": [
+              49,
+              164
+            ],
+            "hipRight": [
+              132,
+              164
+            ]
+          },
+          "anchorName": "neck",
+          "anchor": [
+            94,
+            18
+          ],
+          "opaqueBounds": [
+            6,
+            6,
+            176,
+            202
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        "armLeft": {
+          "src": "layali/armLeft.webp",
+          "width": 200,
+          "height": 156,
+          "sourceCell": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            59,
+            97,
+            462,
+            407
+          ],
+          "scale": 0.47619047619047616,
+          "padding": 4,
+          "joints": {
+            "shoulder": [
+              29,
+              116
+            ],
+            "elbow": [
+              93,
+              121
+            ],
+            "wrist": [
+              153,
+              64
+            ],
+            "hand": [
+              174,
+              34
+            ]
+          },
+          "anchorName": "shoulder",
+          "anchor": [
+            29,
+            116
+          ],
+          "opaqueBounds": [
+            6,
+            6,
+            194,
+            150
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        "armRight": {
+          "src": "layali/armRight.webp",
+          "width": 192,
+          "height": 158,
+          "sourceCell": [
+            0,
+            512,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            63,
+            92,
+            449,
+            407
+          ],
+          "scale": 0.47619047619047616,
+          "padding": 4,
+          "joints": {
+            "shoulder": [
+              25,
+              125
+            ],
+            "elbow": [
+              74,
+              123
+            ],
+            "wrist": [
+              145,
+              65
+            ],
+            "hand": [
+              167,
+              33
+            ]
+          },
+          "anchorName": "shoulder",
+          "anchor": [
+            25,
+            125
+          ],
+          "opaqueBounds": [
+            6,
+            6,
+            186,
+            152
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        "legLeft": {
+          "src": "layali/legLeft.webp",
+          "width": 111,
+          "height": 188,
+          "sourceCell": [
+            512,
+            512,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            88,
+            21,
+            364,
+            505
+          ],
+          "scale": 0.371900826446281,
+          "padding": 4,
+          "joints": {
+            "hip": [
+              31,
+              17
+            ],
+            "knee": [
+              58,
+              78
+            ],
+            "ankle": [
+              52,
+              134
+            ],
+            "foot": [
+              66,
+              184
+            ]
+          },
+          "anchorName": "hip",
+          "anchor": [
+            31,
+            17
+          ],
+          "opaqueBounds": [
+            5,
+            5,
+            105,
+            182
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        "legRight": {
+          "src": "layali/legRight.webp",
+          "width": 142,
+          "height": 187,
+          "sourceCell": [
+            1024,
+            512,
+            512,
+            512
+          ],
+          "sourceCrop": [
+            80,
+            23,
+            441,
+            505
+          ],
+          "scale": 0.371900826446281,
+          "padding": 4,
+          "joints": {
+            "hip": [
+              35,
+              17
+            ],
+            "knee": [
+              74,
+              79
+            ],
+            "ankle": [
+              76,
+              136
+            ],
+            "foot": [
+              93,
+              183
+            ]
+          },
+          "anchorName": "hip",
+          "anchor": [
+            35,
+            17
+          ],
+          "opaqueBounds": [
+            5,
+            5,
+            136,
+            181
+          ],
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      },
+      "drawOrder": [
+        "legLeft",
+        "legRight",
+        "torso",
+        "armLeft",
+        "head",
+        "armRight"
+      ],
+      "bindPose": {
+        "head": {
+          "joint": [
+            -43.0,
+            -313.0
+          ],
+          "rotation": 0,
+          "scale": 1
+        },
+        "torso": {
+          "joint": [
+            -43.0,
+            -313.0
+          ],
+          "rotation": 0,
+          "scale": 1
+        },
+        "armLeft": {
+          "joint": [
+            -110.0,
+            -271.0
+          ],
+          "rotation": 0,
+          "scale": 1.25
+        },
+        "armRight": {
+          "joint": [
+            18.0,
+            -288.0
+          ],
+          "rotation": -0.13962634015954636,
+          "scale": 0.78
+        },
+        "legLeft": {
+          "joint": [
+            -88.0,
+            -167.0
+          ],
+          "rotation": 0,
+          "scale": 1
+        },
+        "legRight": {
+          "joint": [
+            -5.0,
+            -167.0
+          ],
+          "rotation": 0,
+          "scale": 1
+        }
+      },
+      "bindWorldJoints": {
+        "head": {
+          "neck": [
+            -43.0,
+            -313.0
+          ]
+        },
+        "torso": {
+          "neck": [
+            -43.0,
+            -313.0
+          ],
+          "shoulderLeft": [
+            -110.0,
+            -271.0
+          ],
+          "shoulderRight": [
+            18.0,
+            -288.0
+          ],
+          "hipLeft": [
+            -88.0,
+            -167.0
+          ],
+          "hipRight": [
+            -5.0,
+            -167.0
+          ]
+        },
+        "armLeft": {
+          "shoulder": [
+            -110.0,
+            -271.0
+          ],
+          "elbow": [
+            -30.0,
+            -264.75
+          ],
+          "wrist": [
+            45.0,
+            -336.0
+          ],
+          "hand": [
+            71.25,
+            -373.5
+          ]
+        },
+        "armRight": {
+          "shoulder": [
+            18.0,
+            -288.0
+          ],
+          "elbow": [
+            55.631,
+            -294.864
+          ],
+          "wrist": [
+            104.176,
+            -347.371
+          ],
+          "hand": [
+            117.695,
+            -374.476
+          ]
+        },
+        "legLeft": {
+          "hip": [
+            -88.0,
+            -167.0
+          ],
+          "knee": [
+            -61.0,
+            -106.0
+          ],
+          "ankle": [
+            -67.0,
+            -50.0
+          ],
+          "foot": [
+            -53.0,
+            0.0
+          ]
+        },
+        "legRight": {
+          "hip": [
+            -5.0,
+            -167.0
+          ],
+          "knee": [
+            34.0,
+            -105.0
+          ],
+          "ankle": [
+            36.0,
+            -48.0
+          ],
+          "foot": [
+            53.0,
+            -1.0
+          ]
+        }
+      },
+      "groundAnchor": [
+        0,
+        0
+      ],
+      "bounds": {
+        "left": -187.0,
+        "top": -545.0,
+        "right": 145.289,
+        "bottom": -2.0,
+        "width": 332.289,
+        "height": 543.0
+      },
+      "weaponGuide": {
+        "anchor": [
+          94.472,
+          -373.988
+        ],
+        "gripLeft": [
+          71.25,
+          -373.5
+        ],
+        "gripRight": [
+          117.695,
+          -374.476
+        ],
+        "direction": [
+          0,
+          -1
+        ],
+        "suggestedMuzzle": [
+          94.472,
+          -569.0
+        ],
+        "note": "No gun is included. Draw separate gun and drive its recoil/projectile origin from an owner-authored muzzle socket."
+      },
+      "skeleton": {
+        "torso": {
+          "parent": "root",
+          "pivot": "neck"
+        },
+        "head": {
+          "parent": "torso",
+          "parentJoint": "neck",
+          "pivot": "neck"
+        },
+        "armLeft": {
+          "parent": "torso",
+          "parentJoint": "shoulderLeft",
+          "pivot": "shoulder"
+        },
+        "armRight": {
+          "parent": "torso",
+          "parentJoint": "shoulderRight",
+          "pivot": "shoulder"
+        },
+        "legLeft": {
+          "parent": "torso",
+          "parentJoint": "hipLeft",
+          "pivot": "hip"
+        },
+        "legRight": {
+          "parent": "torso",
+          "parentJoint": "hipRight",
+          "pivot": "hip"
+        }
+      }
+    }
+  }
+}
